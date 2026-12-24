@@ -6,10 +6,10 @@
   <title>Aditya Singla | Software & Data Engineer</title>
   <meta name="description" content="Software Engineer and Data Systems Architect specializing in high-throughput data processing, ClickHouse, Dagster ELT pipelines, and scalable backend infrastructure.">
 
-  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <!-- Google Fonts: Newsreader (Anthropic Serif alt), Source Sans 3 (Anthropic Sans alt) & JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 
   <!-- Favicon -->
   <link rel="icon" type="image/jpeg" href="avatar.jpg">
@@ -36,8 +36,9 @@
   --text-tertiary: #64748b;
   --text-brand: #38bdf8;
   --text-emerald: #34d399;
-  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --font-mono: 'JetBrains Mono', monospace;
+  --font-serif: 'Newsreader', 'Georgia', serif;
+  --font-sans: 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
   --container-width: 1120px;
   --header-height: 70px;
   --radius-sm: 6px;
@@ -62,10 +63,12 @@ html {
 
 body {
   font-family: var(--font-sans);
+  font-size: 16px;
   background-color: var(--bg-canvas);
   color: var(--text-primary);
-  line-height: 1.65;
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
   overflow-x: hidden;
 }
 
@@ -77,10 +80,12 @@ body {
 }
 
 h1, h2, h3, h4 {
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
   color: var(--text-primary);
-  font-weight: 700;
-  line-height: 1.2;
-  letter-spacing: -0.025em;
+  font-weight: 500;
+  line-height: 1.18;
+  letter-spacing: -0.015em;
 }
 
 a {
@@ -115,9 +120,11 @@ a {
   display: flex;
   align-items: center;
   gap: 12px;
-  font-weight: 700;
-  font-size: 1.05rem;
-  letter-spacing: -0.02em;
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-size: 1.2rem;
+  letter-spacing: -0.01em;
 }
 
 .nav-avatar {
@@ -264,23 +271,28 @@ a {
 }
 
 .hero-title {
-  font-size: 3.2rem;
-  font-weight: 800;
-  line-height: 1.15;
-  letter-spacing: -0.035em;
-  margin-bottom: 1.2rem;
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-size: 3.6rem;
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.022em;
+  margin-bottom: 1.35rem;
 }
 
 .hero-title span {
   color: var(--text-secondary);
+  font-style: italic;
 }
 
 .hero-text {
-  font-size: 1.1rem;
+  font-family: var(--font-sans);
+  font-size: 1.15rem;
+  font-weight: 400;
   color: var(--text-secondary);
-  line-height: 1.7;
+  line-height: 1.65;
   margin-bottom: 2rem;
-  max-width: 680px;
+  max-width: 660px;
 }
 
 .hero-action-row {
@@ -313,11 +325,13 @@ a {
 }
 
 .metric-val {
-  font-family: var(--font-mono);
-  font-size: 1.85rem;
-  font-weight: 800;
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-size: 2.25rem;
+  font-weight: 500;
   color: var(--text-primary);
   line-height: 1.1;
+  letter-spacing: -0.02em;
   margin-bottom: 4px;
 }
 
@@ -352,9 +366,12 @@ a {
 }
 
 .section-title {
-  font-size: 2.1rem;
-  font-weight: 700;
-  letter-spacing: -0.03em;
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-size: 2.35rem;
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
   margin-bottom: 0.6rem;
 }
 
@@ -402,8 +419,11 @@ a {
 }
 
 .system-card-title {
-  font-size: 1.15rem;
-  font-weight: 700;
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-size: 1.3rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
   margin-bottom: 0.5rem;
 }
 
@@ -461,8 +481,11 @@ a {
 }
 
 .exp-role {
-  font-size: 1.2rem;
-  font-weight: 700;
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-size: 1.4rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
 }
 
 .exp-company {
@@ -603,8 +626,11 @@ a {
 }
 
 .edu-card-title {
-  font-size: 1.15rem;
-  font-weight: 700;
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-size: 1.3rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
   margin-bottom: 4px;
 }
 
@@ -852,8 +878,11 @@ a {
 }
 
 .resource-title {
-  font-size: 1.05rem;
-  font-weight: 700;
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-size: 1.22rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
   margin-bottom: 0.4rem;
   display: flex;
   align-items: center;
@@ -937,7 +966,6 @@ a {
         <li><a href="#systems" class="nav-link">Systems</a></li>
         <li><a href="#skills" class="nav-link">Skills</a></li>
         <li><a href="#resources" class="nav-link">Resources</a></li>
-        <li><a href="tech-articles/" class="nav-link">Tech Articles</a></li>
         <li><a href="#education" class="nav-link">Credentials</a></li>
         <li><a href="#contact" class="nav-link">Contact</a></li>
       </ul>
@@ -1309,45 +1337,6 @@ a {
         <div class="resource-link" style="color: var(--text-tertiary); cursor: default;">
             <i class="fa-solid fa-laptop-code"></i> Daily Driver Environment
           </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Latest Tech Article Preview Section -->
-  <section class="section" id="articles">
-    <div class="container">
-      <div class="section-header" style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 1rem;">
-        <div>
-          <h2 class="section-title">Latest Tech Article</h2>
-          <p class="section-desc">First-principles architectural breakdowns and AI system design notes.</p>
-        </div>
-        <a href="tech-articles/" class="btn btn-secondary" style="font-size: 0.85rem;">
-          View All Articles <i class="fa-solid fa-arrow-right"></i>
-        </a>
-      </div>
-
-      <!-- Single Featured Headline Box (Latest: November 19, 2026) -->
-      <div class="resource-card" style="border-color: rgba(56, 189, 248, 0.3); background: linear-gradient(180deg, rgba(56, 189, 248, 0.03) 0%, var(--bg-surface) 100%);">
-        <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 0.85rem;">
-          <span class="resource-badge">Distributed Systems &amp; High-Throughput Concurrency</span>
-          <span style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-tertiary);"><i class="fa-regular fa-calendar"></i> November 19, 2026</span>
-          <span style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-emerald);"><i class="fa-regular fa-clock"></i> 8 min read</span>
-        </div>
-
-        <h3 style="font-size: 1.35rem; font-weight: 700; line-height: 1.35; margin-bottom: 0.75rem;">
-          <a href="tech-articles/#singleflight-request-coalescing-thundering-herd" style="color: var(--text-primary);">Request Coalescing &amp; Singleflight: Eliminating Thundering Herds and Cache Stampedes Without Distributed Locks</a>
-        </h3>
-
-        <p style="font-size: 0.93rem; color: var(--text-secondary); line-height: 1.65; margin-bottom: 1.25rem;">
-          When high-traffic cache keys expire, thousands of concurrent requests miss cache simultaneously and bombard downstream databases with identical queries, triggering severe connection pool exhaustion. Request coalescing via singleflight deduplicates in-flight calls in memory, ensuring only one worker queries the database while all concurrent callers block and share the identical result.
-        </p>
-
-        <div style="display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--border-subtle); padding-top: 1rem; flex-wrap: wrap; gap: 10px;">
-          <a href="tech-articles/#singleflight-request-coalescing-thundering-herd" class="btn btn-primary" style="padding: 7px 14px; font-size: 0.825rem;">
-            Read Full Breakdown <i class="fa-solid fa-arrow-right"></i>
-          </a>
-          <span style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-tertiary);">Opens Tech Articles Archive</span>
         </div>
       </div>
     </div>
