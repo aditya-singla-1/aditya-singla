@@ -614,7 +614,7 @@ a {
 /* Education & Certs */
 .edu-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(2, 1fr);
   gap: 1.25rem;
 }
 
@@ -971,9 +971,6 @@ a {
       </ul>
 
       <div class="nav-cta">
-        <a href="#contact" class="btn btn-primary">
-          <i class="fa-solid fa-phone"></i> Discuss Solutions
-        </a>
         <button class="mobile-toggle" aria-label="Toggle navigation">
           <i class="fa-solid fa-bars"></i>
         </button>
@@ -1346,6 +1343,34 @@ a {
           <p class="edu-card-desc">
             Rigorous engineering foundation in data structures, algorithms, computer architecture, digital signal processing, and low-level computing.
           </p>
+        </div>
+
+        <div class="edu-card">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 8px;">
+            <div>
+              <div class="edu-card-title">AWS Certified Cloud Practitioner</div>
+              <div class="edu-card-sub">Amazon Web Services (AWS)</div>
+            </div>
+            <span class="badge badge-emerald" style="font-size: 0.72rem; white-space: nowrap;"><i class="fa-solid fa-certificate"></i> Verified</span>
+          </div>
+          <span class="edu-card-date">Issued Oct 25, 2026 · Expires Oct 25, 2029</span>
+          <p class="edu-card-desc" style="margin-bottom: 0.85rem;">
+            Foundational expertise in AWS services, cloud security, IAM, EC2, S3, Lambda, RDS, VPC, and cloud cost optimization.
+          </p>
+          <div style="font-family: var(--font-mono); font-size: 0.74rem; color: var(--text-tertiary); margin-bottom: 1.1rem; word-break: break-all;">
+            ID: 50964e7cade6423f9a22db59b76a75fb
+          </div>
+          <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+            <a href="https://www.credly.com/badges/27e7df6d-dc4b-4e2a-98a2-df2e5e601d1b" target="_blank" rel="noopener noreferrer" class="contact-action-btn" style="color: var(--text-brand); border-color: rgba(56, 189, 248, 0.3);">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> Verify Badge
+            </a>
+            <a href="https://aws.amazon.com/verification" target="_blank" rel="noopener noreferrer" class="contact-action-btn">
+              <i class="fa-brands fa-aws"></i> AWS Verification
+            </a>
+            <button class="contact-action-btn" onclick="copyToClipboard('50964e7cade6423f9a22db59b76a75fb', 'AWS Validation Number')">
+              <i class="fa-regular fa-copy"></i> Copy ID
+            </button>
+          </div>
         </div>
 
         <div class="edu-card">
